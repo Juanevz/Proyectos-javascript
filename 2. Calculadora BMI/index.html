@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora BMI</title> <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contendedor"> 
+        <h1>Calculadora BMI</h1> 
+
+        <div class="input_group">
+            <label for="peso">Peso (Kg):</label>
+            <input type="number" id="peso" placeholder="Peso">
+        </div>
+
+        <div class="input_group">
+            <label for="altura">Altura (cm):</label>
+            <input type="number" id="altura" placeholder="Altura">
+        </div>
+        <button onclick="calcularBMI()"> Calcular BMI </button>
+        <P id="resultado"></P>
+    </div>  
+
+
+    <script src="script.js" async defer></script>
+</body>
+</html>
